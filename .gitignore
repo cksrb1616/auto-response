@@ -1,0 +1,13 @@
+# Personal data files — do NOT commit
+memory.md
+setting.md
+
+# Dev server (not needed for GitHub Pages)
+server.js
+
+# Claude Code local config
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
